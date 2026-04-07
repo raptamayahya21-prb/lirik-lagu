@@ -1,0 +1,1 @@
+print("maafin aku please..." * 1000 ) 
